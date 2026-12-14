@@ -1,0 +1,19 @@
+name: Print Last Commit
+
+on:
+  push:
+    branches:
+      - '**'
+
+jobs:
+  print-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print commit details
+        env:
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          echo "Branch: ${{ github.ref_name }}"
+          echo "Commit Hash: ${{ github.sha }}"
+          echo "Commit Message: $COMMIT_MSG"
