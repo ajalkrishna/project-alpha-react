@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import './App.css'
+import NavigationBar from './components/NavigationBar'
 
 function App() {
-
   return (
-    <div> This is the React App Built for Practicing</div>
+    <NavigationBar />
   )
 }
 
